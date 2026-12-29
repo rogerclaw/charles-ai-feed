@@ -1,0 +1,228 @@
+{
+  "generated_at": "2026-12-29T21:10:24.837Z",
+  "window_hours": 24,
+  "source": "X search, last 24 hours, ranked by likes plus twice bookmarks",
+  "count": 20,
+  "posts": [
+    {
+      "id": "2137744405453037792",
+      "author": "@theo",
+      "name": "Theo - t3.gg",
+      "text": "Me: \"Hey chatgpt, can you build this giant game idea I've had for months?\" Chat: \"Yep! Just finished, took about 1.5 hours and cost ~$30 in tokens\" Me: \"Awesome! Can you make it so my friends can install it on their...",
+      "likes": 9590,
+      "bookmarks": 965,
+      "reposts": 214,
+      "url": "https://x.com/theo/status/2137744405453037792",
+      "time": "2026-12-29T02:55:58.000Z"
+    },
+    {
+      "id": "2137657105649742063",
+      "author": "@theo",
+      "name": "Theo - t3.gg",
+      "text": "Gemini 4 Neon is still an incredible model.",
+      "likes": 6905,
+      "bookmarks": 132,
+      "reposts": 126,
+      "url": "https://x.com/theo/status/2137657105649742063",
+      "time": "2026-12-28T21:09:04.000Z"
+    },
+    {
+      "id": "2137803098911539676",
+      "author": "@theo",
+      "name": "Theo - t3.gg",
+      "text": "What if I told you that you could use T3 Code and all your subs via Grok Bot? cmd+k \"mcp\", takes ~4 clicks to set up :)",
+      "likes": 2488,
+      "bookmarks": 2030,
+      "reposts": 59,
+      "url": "https://x.com/theo/status/2137803098911539676",
+      "time": "2026-12-29T06:49:11.000Z"
+    },
+    {
+      "id": "2137680009653592282",
+      "author": "@theo",
+      "name": "Theo - t3.gg",
+      "text": "Story time! Here's why I don't like working with Mistral. > Run popular coding app called T3 Code > Enable Claude Code and ChatGPT Codex support with official methods (Agent SDK and Codex App Server) > ACP appears as...",
+      "likes": 3487,
+      "bookmarks": 686,
+      "reposts": 43,
+      "url": "https://x.com/theo/status/2137680009653592282",
+      "time": "2026-12-28T22:40:05.000Z"
+    },
+    {
+      "id": "2137743675757404622",
+      "author": "@theo",
+      "name": "Theo - t3.gg",
+      "text": "If you feel like you're falling behind, remember that most devs still barely even understand what tokens are Quoting a price comparison: Opus 5.6 costs half of GPT-6.3 Astra, so why pay for Astra for daily coding?",
+      "likes": 4049,
+      "bookmarks": 368,
+      "reposts": 76,
+      "url": "https://x.com/theo/status/2137743675757404622",
+      "time": "2026-12-29T02:53:04.000Z"
+    },
+    {
+      "id": "2137715477124448621",
+      "author": "@theo",
+      "name": "Theo - t3.gg",
+      "text": "ngl this looks great! We need more high quality open source software for building with agents",
+      "likes": 2417,
+      "bookmarks": 741,
+      "reposts": 37,
+      "url": "https://x.com/theo/status/2137715477124448621",
+      "time": "2026-12-29T01:01:01.000Z"
+    },
+    {
+      "id": "2137946136556007916",
+      "author": "@thdxr",
+      "name": "dax",
+      "text": "i don’t really know what happens from here as a company once you see someone do this to one of your products, don’t you have to rewrite it? imagine if this was an internal demo, would be hard to ignore Quoting a demo...",
+      "likes": 2360,
+      "bookmarks": 703,
+      "reposts": 44,
+      "url": "https://x.com/thdxr/status/2137946136556007916",
+      "time": "2026-12-29T16:17:34.000Z"
+    },
+    {
+      "id": "2137935337619902566",
+      "author": "@kimmonismus",
+      "name": "Chubby♨️",
+      "text": "Omg. it happend. Google confirms a hacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon over Christmas. On December 24 and 25, the attacker exploited a vulnerability involving an employee credential to gain...",
+      "likes": 2663,
+      "bookmarks": 438,
+      "reposts": 168,
+      "url": "https://x.com/kimmonismus/status/2137935337619902566",
+      "time": "2026-12-29T15:34:40.000Z"
+    },
+    {
+      "id": "2137766204886409402",
+      "author": "@trq212",
+      "name": "Thariq",
+      "text": "this uses an iOS-compatible runtime for the browser, so you don't need to use xcode- kind of nuts Quoting OpenAI: you can now build and preview iPhone apps from your iPhone in Codex Cloud, with a live preview and no...",
+      "likes": 2211,
+      "bookmarks": 657,
+      "reposts": 53,
+      "url": "https://x.com/trq212/status/2137766204886409402",
+      "time": "2026-12-29T04:22:35.000Z"
+    },
+    {
+      "id": "2137937637969125448",
+      "author": "@dabit3",
+      "name": "nader dabit",
+      "text": "Going into 2027 I feel this is the highest leverage architecture for agent orchestration (for software engineering) → Top level agent can create and delegate to all children (proactive) → Next level of agents own...",
+      "likes": 770,
+      "bookmarks": 942,
+      "reposts": 35,
+      "url": "https://x.com/dabit3/status/2137937637969125448",
+      "time": "2026-12-29T15:43:48.000Z"
+    },
+    {
+      "id": "2137968656034492450",
+      "author": "@theo",
+      "name": "Theo - t3.gg",
+      "text": "Now we’re cooking Quoting Bennett Schwartz: since everyone is building T3 Code for everything, he jumped in on the trend.",
+      "likes": 1826,
+      "bookmarks": 299,
+      "reposts": 19,
+      "url": "https://x.com/theo/status/2137968656034492450",
+      "time": "2026-12-29T17:47:03.000Z"
+    },
+    {
+      "id": "2137962226292031755",
+      "author": "@ClementDelangue",
+      "name": "clem 🤗",
+      "text": "another reason why concentrating capabilities in a few labs isn't safe: weights can and will be stolen (and so if they're 10x more capable than everyone else, it will create massive risks!). We need open-source to...",
+      "likes": 1882,
+      "bookmarks": 150,
+      "reposts": 244,
+      "url": "https://x.com/ClementDelangue/status/2137962226292031755",
+      "time": "2026-12-29T17:21:30.000Z"
+    },
+    {
+      "id": "2137755184747147649",
+      "author": "@theo",
+      "name": "Theo - t3.gg",
+      "text": "My \"why ssh sucks\" video just went live and half the comments are trying to explain why I'm wrong. Meanwhile, I'm on an airplane with shit wifi. I just tried typing into the terminal of one of my servers over SSH. 3+...",
+      "likes": 1790,
+      "bookmarks": 175,
+      "reposts": 15,
+      "url": "https://x.com/theo/status/2137755184747147649",
+      "time": "2026-12-29T03:38:48.000Z"
+    },
+    {
+      "id": "2137787760983539841",
+      "author": "@theo",
+      "name": "Theo - t3.gg",
+      "text": "Another reset tomorrow! Good opportunity to fire up some of my absurd prompts that can run for 24 hours straight and fix up any codebase. Will link below :) Theo plans to use tomorrow's usage reset to run his long...",
+      "likes": 1506,
+      "bookmarks": 261,
+      "reposts": 17,
+      "url": "https://x.com/theo/status/2137787760983539841",
+      "time": "2026-12-29T05:48:15.000Z"
+    },
+    {
+      "id": "2137815821040943262",
+      "author": "@theo",
+      "name": "Theo - t3.gg",
+      "text": "Someone just hit me up freaking out about how t3 code was wasting so many tokens compared to vanilla codex. Their “proof” was 4 prompts that used under 90k tokens. Combined. Stock codex used ~10k tokens per task. We...",
+      "likes": 1769,
+      "bookmarks": 98,
+      "reposts": 7,
+      "url": "https://x.com/theo/status/2137815821040943262",
+      "time": "2026-12-29T07:39:45.000Z"
+    },
+    {
+      "id": "2137989116163707147",
+      "author": "@OpenAIDevs",
+      "name": "OpenAI Developers",
+      "text": "What does it take to make a virtual world sound real? We used sound generation and GPT-6.3 Astra in Codex to build soundscapes for a gravity-defying swimming pool, a recreation of the International Space Station, and...",
+      "likes": 1278,
+      "bookmarks": 303,
+      "reposts": 82,
+      "url": "https://x.com/OpenAIDevs/status/2137989116163707147",
+      "time": "2026-12-29T19:08:21.000Z"
+    },
+    {
+      "id": "2137944238176546874",
+      "author": "@svpino",
+      "name": "Santiago",
+      "text": "Must-read for software engineers. Go straight to Chapter 6 if you already know how to build an agent. That's where the real fun starts! The book takes one problem and shows you 4 different ways of solving it using...",
+      "likes": 345,
+      "bookmarks": 389,
+      "reposts": 27,
+      "url": "https://x.com/svpino/status/2137944238176546874",
+      "time": "2026-12-29T16:10:02.000Z"
+    },
+    {
+      "id": "2137910874820301156",
+      "author": "@Sumanth_077",
+      "name": "Sumanth",
+      "text": "10 GitHub repositories every AI Engineer should explore in 2027! 1. LLMs from Scratch Learn how to implement a GPT-like LLM from scratch in PyTorch, covering tokenization, attention mechanisms, pretraining, and...",
+      "likes": 94,
+      "bookmarks": 104,
+      "reposts": 19,
+      "url": "https://x.com/Sumanth_077/status/2137910874820301156",
+      "time": "2026-12-29T13:57:27.000Z"
+    },
+    {
+      "id": "2137933338707124707",
+      "author": "@kebura_P",
+      "name": "shogo kajiyama",
+      "text": "🚀 ffmpeg-skill 5.6.0 is here. 19 separate video production skills. Now together in one place. I’ve brought workflows from all 19 specialist skills into ffmpeg-skill, giving AI agents like Claude Code and Codex a...",
+      "likes": 48,
+      "bookmarks": 104,
+      "reposts": 0,
+      "url": "https://x.com/kebura_P/status/2137933338707124707",
+      "time": "2026-12-29T15:26:43.000Z"
+    },
+    {
+      "id": "2137777231032435027",
+      "author": "@getpy",
+      "name": "Ankur Gupta",
+      "text": "In 2027, infosec companies running AI agents will require: - Allowlisted CLI commands only - Read-only filesystem, one capped write path - Sandboxed execution, default-deny network - Memory and disk IO limits -...",
+      "likes": 84,
+      "bookmarks": 55,
+      "reposts": 3,
+      "url": "https://x.com/getpy/status/2137777231032435027",
+      "time": "2026-12-29T05:06:24.000Z"
+    }
+  ]
+}
